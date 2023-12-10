@@ -1,6 +1,6 @@
 1. Be kell SSH-zni a MyGrok szerverre.
 
-ssh -R 2222:localhost:22 pi@pgy.no-ip.hu -p 1980
+ssh -R 2222:localhost:22 user@mygrok.hu -p 1980
 
 2. Onnan vissza SSH-zni az induló gépre. 
 (80 port az induló gép szerver portja, ezen figyel a webapp)
